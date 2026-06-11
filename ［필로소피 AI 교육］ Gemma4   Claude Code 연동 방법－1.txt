@@ -1,0 +1,19 @@
+Gemma4 + Claude Code 연동 방법
+
+1. Google에서 LM Studio를 다운로드 받으세요.
+
+2. LM Studio에서 Gemma4를 다운로드 받으세요.
+
+3. AntiGravity 또는 Cursor 등을 이용해서 .claude 폴더를 만들고, settings.json 파일을 만드세요.
+
+4. settings.json 파일에 다음 내용을 넣어주세요.
+
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "http://127.0.0.1:1234"
+  },
+  "model": "google/gemma-4-e4b"
+} 
+
+5. LM Studio developer에서 우측에서 모델 context 길이 세팅하기
+context 길이를 최대로 늘리기
